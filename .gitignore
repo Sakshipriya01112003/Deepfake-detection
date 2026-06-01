@@ -1,0 +1,32 @@
+# ── Python/Backend ignores ────────────────────────────────────────────────────
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/logs/
+backend/uploads/
+
+# Large model weight files (keep directory structure but ignore weight files)
+backend/models/weights/*
+!backend/models/weights/.gitkeep
+
+# ── React/Frontend ignores ────────────────────────────────────────────────────
+Frontend/node_modules/
+Frontend/build/
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.development.local
+Frontend/.env.test.local
+Frontend/.env.production.local
+Frontend/npm-debug.log*
+Frontend/yarn-debug.log*
+Frontend/yarn-error.log*
+
+# ── General OS & IDE ignores ──────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
